@@ -1,43 +1,31 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=900&size=24&duration=3000&pause=840&color=F8F8F8FF&background=000000FF&vCenter=true&width=1000&height=83&lines=Hello%2C+This+is+Joseph+Chidubem+Okafor;I'm+a+passionate+Software+Engineer;Interested+in+learning+new+technologies+in+tech)](https://git.io/typing-svg)
-----------------------------------------------------------------------------------------------------------------------------
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/mrchidubem)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/dubicventures/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/ChidubemOkafo17)](https://twitter.com/ChidubemOkafo17)
-[![](https://visitcount.itsvg.in/api?id=okwareddevnest&label=Profile%20Views&color=6&icon=0&pretty=false)](https://visitcount.itsvg.in)
+### Joseph Chidubem Okafor
 
+Full-stack engineer in Lagos. I build software people trust with their money and their work: payments, real-time apps and the backends behind them, from the database to the screen.
 
-### Languages and Tools
-----------------------------------------------------------------------------------------------------------------------------
-<p align="left">
-    <!-- Existing Logos with Corrections -->
-    <!-- <img src="https://img.shields.io/badge/-ICP-black?style=flat-square&logo=internet-computer&logoColor=white" width="80" height="30"/> -->
-  <img src="https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=white" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3&logoColor=white" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Vue.js-black?style=flat-square&logo=vue.js&logoColor=white" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=next.js" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-React-black?style=flat-square&logo=react" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Node.js-black?style=flat-square&logo=node.js" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Express-black?style=flat-square&logo=express" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-MongoDB-black?style=flat-square&logo=MongoDB" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-PostgreSQL-black?style=flat-square&logo=postgresql" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Supabase-black?style=flat-square&logo=Supabase" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Flask-black?style=flat-square&logo=Flask" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Django-black?style=flat-square&logo=Django" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-PHP-black?style=flat-square&logo=PHP" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-MySQL-black?style=flat-square&logo=mysql" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Linux-black?style=flat-square&logo=Linux" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=GitHub" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Visual Studio Code-black?style=flat-square&logo=Visual-Studio-Code" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Microsoft Azure-black?style=flat-square&logo=Microsoft-Azure" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-Docker-black?style=flat-square&logo=Docker" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-C-black?style=flat-square&logo=c" width="80" height="30"/>
-<img src="https://img.shields.io/badge/-shadcn/ui-black?style=flat-square&logo=tailwindcss" width="80" height="30"/>
+Now: building the backend of [Kyrier](https://kyrier-website.kyrier-dev.workers.dev) at Yuniq Technologies, and working remotely with Oneway on AI-powered retail.
 
+&nbsp;
 
+**Selected work**
 
+| | |
+|:--|:--|
+| **[Ajo](https://ajo.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/ajo) | Group savings people can trust. Paystack payments inside the app, a double-entry ledger, live circle chat, five languages. 356 server tests, and 41 protections each broken on purpose to prove a test fails. |
+| **[Beacon](https://beacon-core.josephbeacon.workers.dev)** · [code](https://github.com/mrchidubem/beacon) | Uptime monitoring from six regions. A failure is confirmed from a second city before anyone is paged, and every status update is kept in a history nobody can rewrite. |
+| **[The World Book](https://worldbook.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/worldbook) | A 631-page engineering field guide with its own reader: 448 checks, 330 proven by running them, 1,846 links added with every page still pixel-identical. |
+| **[MovieVerse](https://movieverse.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/movieverse) | Film discovery with same-day release drops, where to watch in 25 countries, and personal release alerts. |
+| **[Portfolio](https://portfolio.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/portfolio) | The site that ties it together: real screens of each live product, in light and dark. |
 
-</p><br />
+&nbsp;
 
+**How I work**
 
+- **Never trust the browser.** The server decides every amount and checks every payment before it writes a single ledger entry.
+- **Assume it runs twice.** Queues deliver at least once, so every job checks before it acts and a payout runs exactly once.
+- **Proof over promises.** I test what I ship, measure before I call anything fast, and say plainly what was not proven.
+
+&nbsp;
+
+**Stack:** TypeScript · Node.js · Hono · PostgreSQL · Redis · Cloudflare Workers · Docker · React · Tailwind CSS · Vitest
+
+[Portfolio](https://portfolio.josephokafor.workers.dev) · [LinkedIn](https://www.linkedin.com/in/dubicventures) · [CV](https://portfolio.josephokafor.workers.dev/resume)
