@@ -13,7 +13,7 @@ Now: building the backend of [Kyrier](https://kyrier-website.kyrier-dev.workers.
 | **[Ajo](https://ajo.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/ajo) | Group savings people can trust. Paystack payments inside the app, a double-entry ledger, live circle chat, five languages. 356 server tests, and 41 protections each broken on purpose to prove a test fails. |
 | **[Beacon](https://beacon-core.josephbeacon.workers.dev)** · [code](https://github.com/mrchidubem/beacon) | Uptime monitoring from six regions. A failure is confirmed from a second city before anyone is paged, and every status update is kept in a history nobody can rewrite. |
 | **[The World Book](https://worldbook.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/worldbook) | A 631-page engineering field guide with its own reader: 448 checks, 330 proven by running them, 1,846 links added with every page still pixel-identical. |
-| **[MovieVerse](https://movieverse.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/movieverse) | Film discovery with same-day release drops, where to watch in 25 countries, and personal release alerts. |
+| **[Enuona](https://enuona.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/enuona) · in progress | Security, people and money for estates: the control room, the gate, the patrol and every household on one system. |
 | **[Portfolio](https://portfolio.josephokafor.workers.dev)** · [code](https://github.com/mrchidubem/portfolio) | The site that ties it together: real screens of each live product, in light and dark. |
 
 &nbsp;
