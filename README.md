@@ -1,8 +1,8 @@
 ### Joseph Chidubem Okafor
 
-Backend engineer in Lagos with 5+ years of experience. I build software people trust with their money and their work: payments, real-time apps and the services behind them, from the database to the screen.
+Software engineer in Lagos with 5+ years of experience. I build software people trust with their money and their work: payments, real-time apps and the services behind them, from the database to the screen.
 
-Now: building the Setup, Mail and Contacts services of [Kyrier](https://kyrier-website.kyrier-dev.workers.dev) at Yuniq Technologies, and working as a software engineer with Oneway on AI-powered retail.
+Now: building the Auth, Setup, Mail and Contacts services of [Kyrier](https://kyrier-website.kyrier-dev.workers.dev) at Yuniq Technologies, and working as a software engineer with Oneway on AI-powered retail.
 
 &nbsp;
 
